@@ -1,19 +1,15 @@
 # Technical Customer Support Portfolio
 
-Hi, I’m Adenike — a data analyst and technical support professional with experience supporting users, analyzing issues, and creating clear technical documentation.  
-
-This mini portfolio showcases how I approach customer support, troubleshooting, and technical communication in SaaS environments.
+Hi, I’m Adenike — a data analyst and technical support professional with experience helping users troubleshoot SaaS tools, analyzing issues, and creating clear technical documentation. This portfolio highlights my approach to customer support, technical problem-solving, and writing guides that improve user experience.
 
 ---
 
 ## Core Skills
-
 - Technical customer support (email & chat)
-- Troubleshooting SaaS tools and dashboards
-- Basic HTML & CSS (reading, understanding, explaining)
+- Troubleshooting SaaS dashboards and tools
 - Writing clear technical documentation & help articles
-- Data analysis for identifying usage patterns and issues
-- SQL & Excel for investigating user or system data
+- Basic HTML & CSS (reading and explaining)
+- Data analysis for identifying usage patterns
 - Translating technical concepts for non-technical users
 
 ---
@@ -29,7 +25,7 @@ Users reported that key metrics on a dashboard were not updating correctly.
 - Checked filters and transformations causing discrepancies
 - Explained findings in simple terms to users
 
-**Outcome:**
+**Impact:**
 - Identified data refresh timing as the root cause
 - Provided clear guidance to users
 - Reduced repeat complaints by documenting the solution
@@ -38,10 +34,10 @@ Users reported that key metrics on a dashboard were not updating correctly.
 
 ## Case Study 2: Writing Clear Technical Documentation
 
-**Task:**  
+**Scenario:**  
 Create a beginner-friendly guide explaining a technical feature.
 
-**What I Did:**
+**Approach:**
 - Broke down the feature into simple steps
 - Avoided jargon and used plain language
 - Structured content for easy scanning
@@ -49,7 +45,7 @@ Create a beginner-friendly guide explaining a technical feature.
 
 ---
 
-**Result:**
+**Impact:**
 - Improved user understanding
 - Reduced repetitive support questions
 
@@ -57,10 +53,10 @@ Create a beginner-friendly guide explaining a technical feature.
 
 ## Case Study 3: Using Data to Improve Customer Support
 
-**Task:**  
+**Scenario:**  
 Analyze user feedback and usage data to identify recurring issues.
 
-**Actions:**
+**Approach:**
 - Reviewed feedback and support tickets
 - Grouped issues by category
 - Highlighted patterns affecting multiple users
@@ -73,9 +69,10 @@ Analyze user feedback and usage data to identify recurring issues.
 
 ---
 
-## Tools I’m Comfortable With
-- Help desk systems (ticket-based workflows)
-- Dashboards & analytics tools
-- GitHub for documentation
-- Google Workspace
-- Slack / async collaboration tools
+## Tools
+- Help desk / ticketing systems  
+- Power BI & dashboards  
+- SQL & Excel  
+- GitHub for documentation  
+- Slack & async collaboration tools
+
